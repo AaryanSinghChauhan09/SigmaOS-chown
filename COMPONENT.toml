@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-chown"
+tier = 2
+stability = "stable"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "chown — change file owner and group"
+upstream = []
+
+[contract]
+provides = ["chown"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test"
+next_milestone = "Maintained"
