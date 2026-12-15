@@ -63,6 +63,7 @@ dependencies = [
 name = "sigmaos-chown"
 version = "0.1.0"
 dependencies = [
+ "libc",
  "pretty_assertions",
  "rustix",
 ]
