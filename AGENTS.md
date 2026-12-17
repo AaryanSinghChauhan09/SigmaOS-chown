@@ -44,3 +44,7 @@ cargo fmt --check
   nondeterministic; SigmaOS uses deterministic lstat fallback.
 - Differential contract: stdout/stderr/exit + resulting tree
   ownership byte-identical to GNU chown 9.4.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-chown-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
