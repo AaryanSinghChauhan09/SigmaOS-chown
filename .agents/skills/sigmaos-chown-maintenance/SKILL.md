@@ -1,6 +1,6 @@
 ---
 name: sigmaos-chown-maintenance
-description: Maintain SigmaOS-chown (system): chown — change file owner and group
+description: "Maintain SigmaOS-chown (system): chown — change file owner and group"
 ---
 
 # SigmaOS-chown Maintenance & Parity Skill
