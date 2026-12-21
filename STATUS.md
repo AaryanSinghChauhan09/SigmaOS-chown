@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  chown
+- Provides:  `chown`
 depends_on = 
 
 maturity
