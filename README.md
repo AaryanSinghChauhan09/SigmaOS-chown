@@ -1,6 +1,6 @@
 # SigmaOS-chown
 
-- **Description:** chown — change file owner and group
+- **Description:** Change file owner and group
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~2302 non-empty LOC
 - **Tests:** `tests/` present

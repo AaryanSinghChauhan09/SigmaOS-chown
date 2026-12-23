@@ -1,10 +1,10 @@
 # SigmaOS-chown
 
-chown — change file owner and group
+Change file owner and group
 
 ## Overview
 
-`SigmaOS-chown` — chown — change file owner and group. It follows the fleet-wide
+`SigmaOS-chown` — Change file owner and group. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

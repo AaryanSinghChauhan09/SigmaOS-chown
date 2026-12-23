@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-chown` code, tests, manifests, or doc
 |-------|-------|
 | **Name** | `SigmaOS-chown` |
 | **Kebab** | `chown` |
-| **Description** | chown — change file owner and group |
+| **Description** | Change file owner and group |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |

@@ -1,6 +1,6 @@
 # SigmaOS-chown Component Wiki
 
-chown — change file owner and group
+Change file owner and group
 
 ## Overview
 

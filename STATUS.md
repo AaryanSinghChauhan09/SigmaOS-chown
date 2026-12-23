@@ -3,7 +3,7 @@
 ## Component
 
 - **Name:** SigmaOS-chown
-- **Description:** chown — change file owner and group
+- **Description:** Change file owner and group
 - **Manifest:** `COMPONENT.toml`
 - **Agent rules:** `AGENTS.md`
 
